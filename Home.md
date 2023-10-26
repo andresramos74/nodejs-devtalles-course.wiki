@@ -86,36 +86,60 @@ Sección 16: Rest - Clean Architecture
 
 Sección 17. Rest Testing 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/fe32f0a4-84d6-4455-86a6-0ab6e7a092e6)
+
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/6c3feca7-95d0-4b24-a8bb-83dd573126d3)
 
 Sección 18: Autenticación y Autorización 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/8a6e547c-bdf5-4484-a9bb-d311c34c9551)
+
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/6baa410f-67f1-416a-bc95-45c0adbcb7aa)
 
 Sección 19: Enviar correo + Validación de Tokens 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/77ccdb98-9942-4c71-bec2-7fc26eb7c650)
 
 Sección 20: Protección de rutas, relaciones, middlewares y paginación 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/b5c1910f-80a6-4f58-b03e-b7e6a079e1b4)
+
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/cd6d39ba-fb3f-4355-b89c-eca924d68306)
 
 Sección 21: Relaciones y semilla
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/e4d09572-062b-4645-9d49-0b6d739e6e92)
 
 Sección 22: Carga de archivos - Simple y Múltiple 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/4d5e6bb4-9d79-4c5e-83b5-ee68ee6dc669)
+
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/7de95cab-4006-4379-a8bd-8657bfc84efa)
 
 Sección 23: WebHooks 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/e14b6b2d-d7c4-4622-ab22-60a6abebcbd2)
+
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/3fb1bd6f-2e65-4766-bcd8-e39e6bdbde6e)
 
 Sección 24: Seguridad de Webhooks
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/547ad4f9-a217-4f96-880a-3a418605601b)
 
 Sección 25: Edge Functions con Netlify 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/f416c43f-b792-44e5-b688-aacd34ee0a38)
 
 Sección 26: Websockets 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/9d431307-1715-4ad2-8ec9-54a55cb1dab8)
 
 Sección 27: RESTApi + WebSockets - Aplicación de colas 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/89220d9f-7b4d-4ad8-abe3-30ee0827950e)
+
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/30d3e7da-cec7-4df1-977c-787be8bb5aff)
 
 Sección 28: Cierre del curso 
 
+![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/ae240394-bb05-4044-961a-7e68de7a18ca)
