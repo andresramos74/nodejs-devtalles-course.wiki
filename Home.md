@@ -10,7 +10,7 @@ Sección 2: Fundamentos de Node - Primeros pasos
 
 ![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/88459e25-fba2-4f51-96ad-03ca5cf1cf88)
 
-Sección 3 Desarrollando en Node 
+Sección 3: Desarrollando en Node 
 
 ![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/ec4c3cbc-00e6-4728-82ac-564ffef208fd)
 
@@ -32,7 +32,7 @@ Sección 6: Aplicación de consola - Clean Architecture - Primeros
 
 ![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/b836903d-8f4f-466e-b27f-85dd01f4d506)
 
-Sección 7. Aplicación de consola - Testing 
+Sección 7: Aplicación de consola - Testing 
 
 ![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/65e639a3-e697-4aad-85e5-5459f01bf31c)
 
@@ -66,7 +66,7 @@ Sección 12: NOC - Testing - Clean Architecture
 
 ![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/e21a4202-7b76-4ca1-b711-6af1c46f126a)
 
-Sección 13 WebServer - Http/Http2 
+Sección 13: WebServer - Http/Http2 
 
 ![image](https://github.com/andresramos74/nodejs-devtalles-course/assets/98722822/e93c124e-46e8-4f6a-a6d1-4d933b286c45)
 
